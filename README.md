@@ -6,7 +6,7 @@
 
 ## About
 
-A short DIY perfume recipe inspired by Bleu de Chanel, built only from its public notes (lemon, grapefruit, mint, ginger, cedarwood, sandalwood, incense) — not the proprietary formula. The entry gives gram weights for a 30g bottle at about 15% fragrance (4.5g of oils plus 25.5g of perfumer's alcohol, all weighable on a kitchen scale), base-to-top mixing steps, a 2–3 week maceration, and a patch-test safety note.
+A short DIY perfume recipe inspired by Bleu de Chanel, built only from its public notes (lemon, grapefruit, mint, ginger, cedarwood, sandalwood, incense) — not the proprietary formula. The entry (727 characters) gives gram weights for a 30g bottle at about 15% fragrance: the seven oils sum to exactly 4.5g (2.5g base, 0.5g heart, 1.5g top), plus 25.5g of perfumer's alcohol, all weighable on a kitchen scale. It also covers base-to-top mixing steps, a 2–3 week maceration, and a patch-test safety note.
 
 ## The entry
 
